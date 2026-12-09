@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: django-cotton
-  version: "2.9.0"
+  version: "2.10.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/django_cotton-${{ version }}.tar.gz
-  sha256: 58d4f76bb2acff4b8b937be257b81b8c9a21877edc95cb1e8decd16c0f0bca84
+  sha256: 1bccaeaa2999776e9abed0ee8527c9ae8395b0420d1967724ad6288152d3fd28
 
 build:
   number: 0
